@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Curious Owl | Publishing Tool</title>
+<style>
+  :root { --ink:#0A0908; --panel:#141210; --line:#2a2622; --amber:#FFCD3C; --cream:#F4E9D0; --dim:#8d8375; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--ink); color:var(--cream);
+         font:16px/1.7 "Segoe UI",system-ui,-apple-system,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:72px 24px 90px; }
+  .badge { color:var(--dim); font-size:11px; letter-spacing:.22em;
+           text-transform:uppercase; margin-bottom:18px; }
+  h1 { font-size:38px; line-height:1.15; margin:0 0 18px; letter-spacing:-.01em; }
+  h1 span { color:var(--amber); }
+  p { color:#d8cdb8; }
+  .lead { font-size:18px; color:var(--cream); }
+  .card { background:var(--panel); border:1px solid var(--line);
+          border-radius:10px; padding:20px 22px; margin:26px 0; }
+  .card h2 { font-size:12px; letter-spacing:.16em; text-transform:uppercase;
+             color:var(--amber); margin:0 0 10px; }
+  ul { padding-left:20px; margin:0; }
+  li { margin:6px 0; color:#d8cdb8; }
+  footer { border-top:1px solid var(--line); margin-top:44px; padding-top:18px;
+           color:var(--dim); font-size:13px; display:flex; gap:18px; flex-wrap:wrap; }
+  a { color:var(--cream); border-bottom:1px solid #3a342c; text-decoration:none; }
+  a:hover { color:var(--amber); border-color:var(--amber); }
+</style>
+</head>
+<body>
+<main>
+  <div class="badge">Publishing tool</div>
+  <h1>The Curious <span>Owl</span></h1>
+  <p class="lead">A small, single-account tool that sends The Curious Owl's own
+  vertical videos to TikTok, YouTube and Instagram on a fixed twice-daily
+  schedule.</p>
+
+  <div class="card">
+    <h2>What it does</h2>
+    <ul>
+      <li>Connects one TikTok account with Login Kit.</li>
+      <li>Uploads a finished 1080x1920 MP4 with its title and caption.</li>
+      <li>Publishes to the connected account, or sends it to the TikTok inbox
+      for a final confirmation.</li>
+      <li>Keeps a local record so the same video is never posted twice.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>What it does not do</h2>
+    <ul>
+      <li>No other users' accounts, no multi-tenant access.</li>
+      <li>No reading of comments, followers or other people's data.</li>
+      <li>No advertising, no resale of data.</li>
+    </ul>
+  </div>
+
+  <p>Written about in plain English: the tool is a publishing pipe for one
+  channel. It exists so a two-person studio can keep a twice-daily schedule
+  without touching three apps every day.</p>
+
+  <footer>
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="https://www.youtube.com/@the_curious_owll">YouTube</a>
+  </footer>
+</main>
+</body>
+</html>
